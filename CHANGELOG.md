@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3
+
+- Removed the build folder path from the program file.
+
 ## 1.2.2
 
 - Window footer with the running version, GitHub, and Donate links.

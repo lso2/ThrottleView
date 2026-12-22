@@ -18,4 +18,4 @@ using System.Windows;
 
 // Single source of the app version. Installer.iss reads it from the built exe, and the
 // Windows file version falls back to it.
-[assembly: AssemblyVersion("1.2.2.0")]
+[assembly: AssemblyVersion("1.2.3.0")]

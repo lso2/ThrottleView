@@ -16,6 +16,8 @@
     <Deterministic>true</Deterministic>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>throttleview.ico</ApplicationIcon>
+    <!-- Source paths in the exe start at the project name. -->
+    <PathMap>$(MSBuildProjectDirectory)=ThrottleView</PathMap>
     <LangVersion>7.3</LangVersion>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
