@@ -46,6 +46,8 @@ OutputBaseFilename=ThrottleViewSetup-{#MyAppVersion}-release
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+; Setup continues only after the license is accepted.
+LicenseFile=LICENSE
 ArchitecturesInstallIn64BitMode=x64
 ArchitecturesAllowed=x64
 CloseApplications=yes
@@ -57,8 +59,9 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 [Files]
 ; Uses the {#Config} build selected above (Release if present, otherwise Debug).
 Source: "ThrottleView\bin\x64\{#Config}\{#MyAppExe}"; DestDir: "{app}"; Flags: ignoreversion
-; The GPLv3 text is installed with the program.
+; The license is installed with the program.
 Source: "LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
+Source: "LibreHardwareMonitor\THIRD-PARTY.txt"; DestDir: "{app}"; Flags: ignoreversion
 ; Optional sensor library for accurate CPU/GPU temperatures. Bundled only if you placed it next to
 ; the exe before compiling. ThrottleView loads it at runtime if present, otherwise it falls back to
 ; the WMI thermal zone.
@@ -73,3 +76,10 @@ Filename: "{app}\{#MyAppExe}"; Description: "Launch ThrottleView"; Flags: nowait
 
 [UninstallRun]
 Filename: "{cmd}"; Parameters: "/c taskkill /im {#MyAppExe} /f"; Flags: runhidden; RunOnceId: "StopThrottleView"
+
+[Code]
+// The license page opens with nothing agreed to, on a first install and on an upgrade.
+procedure InitializeWizard;
+begin
+  WizardForm.LicenseNotAcceptedRadio.Checked := True;
+end;

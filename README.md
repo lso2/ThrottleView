@@ -5,7 +5,7 @@
 ![C#](https://img.shields.io/badge/C%23-7.3-239120.svg?logo=csharp&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-WPF-1f6feb.svg)
 ![Version](https://img.shields.io/badge/Version-1.2.2-success.svg)
-![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
+![License](https://img.shields.io/badge/License-Source--available-blue.svg)
 
 ThrottleView is a system-tray throttle monitor for Windows. It shows when your PC is being throttled, how badly, when, and why. It reads the processor clock against base from the CPU's hardware counter, separates heat from a power limit using temperature, and names the relevant apps. Everything runs locally as a single tray app with no administrator rights and no runtime to install.
 
@@ -281,6 +281,8 @@ ThrottleView/
 
 ## Contributing
 
+Pull requests are welcome. Contributed code becomes part of ThrottleView and belongs to PlexPixel. [CONTRIBUTING.md](.github/CONTRIBUTING.md) has the terms.
+
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/your-feature`)
 3. Make your changes (keep to documented counters and the existing C# 7.3 / .NET Framework 4.8 target)
@@ -297,7 +299,12 @@ PlexPixel ([plexpixel.com](https://plexpixel.com))
 
 Copyright (C) 2026 PlexPixel
 
-ThrottleView is licensed under the GNU General Public License version 3 (GPL-3.0-only). The full text is in [LICENSE](LICENSE). Sections 15 and 16 of the license disclaim any warranty and limit liability.
+ThrottleView is source-available under the PlexPixel Community License 1.0. The full text is in [LICENSE](LICENSE), and it is the text that applies.
+
+- **Allowed:** using ThrottleView for free at home and at work, reading the code, building it unmodified, changing a copy for your own personal, non-work use as one person, and forking it to send a pull request.
+- **Not allowed:** using a changed copy for work, publishing, sharing, renaming or selling a copy or a modified version, publishing patches or prompts that make one, using the code in another product, and using AI to turn the code into another product.
+
+The ThrottleView and PlexPixel names and logos are not licensed. LibreHardwareMonitor is under its own license in [THIRD-PARTY.txt](LibreHardwareMonitor/THIRD-PARTY.txt).
 
 ---
 
